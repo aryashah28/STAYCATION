@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAYCATION | Premium Resort & Retreat</title>
+    <meta name="description"
+        content="Experience unparalleled luxury at Staycation Resort. Discover our premium rooms, dining, exclusive packages, and unforgettable experiences.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">STAYCATION</a>
+            <div class="menu-icon" id="menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#discover">Discover</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#dine">Dine</a></li>
+                <li><a href="#experiences">Experiences</a></li>
+                <li><a href="#events">Weddings & Festive</a></li>
+                <li><a href="#contact" class="btn-book">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in-up">Find Your Perfect Escape</h1>
+            <p class="fade-in-up delay-1">Immerse yourself in luxury, nature, and tranquility at Staycation.</p>
+            <a href="#discover" class="btn-primary fade-in-up delay-2">Explore the Resort</a>
+        </div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Discover Section -->
+    <section class="discover section" id="discover">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="subtitle">Welcome to</span>
+                <h2>Staycation Resort</h2>
+            </div>
+            <div class="discover-grid">
+                <div class="discover-text slide-in-left">
+                    <h3>A Sanctuary for the Senses</h3>
+                    <p>Nestled in the heart of breathtaking landscapes, Staycation offers a perfect blend of modern
+                        luxury and natural beauty. Our resort is designed to provide you with an unforgettable retreat
+                        where you can disconnect from the world and reconnect with yourself.</p>
+                    <p>From world-class dining to rejuvenating spa experiences, every moment here is crafted with your
+                        ultimate comfort in mind.</p>
+                    <a href="#experiences" class="link-btn">Discover Experiences <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="discover-image slide-in-right">
+                    <img src="assets/nature_view.png" alt="Breathtaking natural view from the resort" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms & Suites Section -->
+    <section class="rooms section bg-light" id="rooms">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="subtitle">Accommodation</span>
+                <h2>Rooms & Suites</h2>
+            </div>
+            <div class="cards-grid">
+                <!-- Standard Room -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://plus.unsplash.com/premium_photo-1661962493427-910e3333cf5a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3RhbmRhcmQlMjByb29tfGVufDB8fDB8fHww"
+                            alt="Standard Room" loading="lazy" style="filter: grayscale(20%) sepia(10%);">
+                        <div class="card-price">From ₹6,000 / night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Standard Room</h3>
+                        <p>A comfortable and clean room with simple elegant design, perfect for short stays.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> Queen Bed</li>
+                            <li><i class="fas fa-users"></i> 2 Guests</li>
+                        </ul>
+                        <a href="#" class="btn-secondary btn-view-room" data-room="standard">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Deluxe Room -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1760067537116-de1f76fe8f95?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGRlbHV4JTIwcm9vbSUyMHdpdGglMjBuYXR1cmUlMjB2aWV3fGVufDB8fDB8fHww"
+                            alt="Deluxe Room" loading="lazy">
+                        <div class="card-price">From ₹15,000 / night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Deluxe Room</h3>
+                        <p>Spacious room featuring modern elegant design and large windows with natural view.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> King Bed</li>
+                            <li><i class="fas fa-users"></i> 2 Guests</li>
+                        </ul>
+                        <a href="#" class="btn-secondary btn-view-room" data-room="deluxe">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Suite -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://www.fourseasons.com/alt/img-opt/~70.1530.0,3889-0,0000-8238,2222-4634,0000/publish/content/dam/fourseasons/images/web/BNG/BNG_829_aspect16x9.jpg"
+                            alt="Suite" loading="lazy" style="filter: hue-rotate(15deg) brightness(0.9);">
+                        <div class="card-price">From ₹20,000 / night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Suite</h3>
+                        <p>Elevate your stay with our expansive suite offering a separate living area.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> King Bed + Sofa</li>
+                            <li><i class="fas fa-users"></i> 4 Guests</li>
+                        </ul>
+                        <a href="#" class="btn-secondary btn-view-room" data-room="suite">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Studio Room -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://www.galliardhomes.com/sites/default/files/images/properties//q38t4CxrcOo.jpg"
+                            alt="Studio Room" loading="lazy" style="filter: saturate(1.5) hue-rotate(-10deg);">
+                        <div class="card-price">From ₹22,000 / night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Studio Room</h3>
+                        <p>Modern studio with an open plan, kitchenette, and stylish premium decor.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> King Bed</li>
+                            <li><i class="fas fa-utensils"></i> Kitchenette</li>
+                        </ul>
+                        <a href="#" class="btn-secondary btn-view-room" data-room="studio">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Connecting Room -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://grandecentrepointsurawong.com/assets/images/room/deluxe-connecting.jpg?v=38"
+                            alt="Connecting Room" loading="lazy" style="filter: contrast(1.1) brightness(0.95);">
+                        <div class="card-price">From ₹28,000 / night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Connecting Room</h3>
+                        <p>Two connecting hotel rooms offering spacious and family-friendly accommodation.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> 2 King Beds</li>
+                            <li><i class="fas fa-users"></i> 6 Guests</li>
+                        </ul>
+                        <a href="#" class="btn-secondary btn-view-room" data-room="connecting">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Single Occupancy -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1635108196981-f21e87e4cc1f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTF8fHNpbmdsZSUyMHJvb21zfGVufDB8fDB8fHww"
+                            alt="Single Occupancy" loading="lazy" style="filter: sepia(30%) hue-rotate(40deg);">
+                        <div class="card-price">From ₹8,000 / night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Single Room</h3>
+                        <p>A cozy single occupancy room designed for solo travelers with a reading nook.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> Single Bed</li>
+                            <li><i class="fas fa-users"></i> 1 Guest</li>
+                        </ul>
+                        <a href="#" class="btn-secondary btn-view-room" data-room="single">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Premium Suite -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://plus.unsplash.com/premium_photo-1661963239507-7bdf41a5e66b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cHJlbWl1bSUyMHN1aXRlfGVufDB8fDB8fHww"
+                            alt="Twin Occupancy" loading="lazy" style="filter: hue-rotate(-30deg);">
+                        <div class="card-price">From ₹45,000 / night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Premium Suite</h3>
+                        <p>Luxurious room with two separate beds and elegant premium decor.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> 2 Twin Beds</li>
+                            <li><i class="fas fa-users"></i> 2 Guests</li>
+                        </ul>
+                        <a href="#" class="btn-secondary btn-view-room" data-room="twin">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Premium Delux Room -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://pullmanphuquoc.com/wp-content/uploads/sites/225/2022/05/Deluxe-King-Ocean-View-1.jpg"
+                            alt="Double Occupancy" loading="lazy" style="filter: contrast(1.2) saturate(1.2);">
+                        <div class="card-price">From ₹35,000 / night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Premium Delux Room</h3>
+                        <p>Luxurious Premium room featuring a large double bed with a beautiful view</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> Double Bed</li>
+                            <li><i class="fas fa-users"></i> 2 Guests</li>
+                        </ul>
+                        <a href="#" class="btn-secondary btn-view-room" data-room="double">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities section" id="amenities">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="subtitle">World Class</span>
+                <h2>Resort Amenities</h2>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <div class="icon"><i class="fas fa-spa"></i></div>
+                    <h4>Luxury Spa</h4>
+                    <p>Rejuvenate your body and mind with our signature treatments.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="icon"><i class="fas fa-dumbbell"></i></div>
+                    <h4>Fitness Center</h4>
+                    <p>State-of-the-art equipment available 24/7 for your wellness routine.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="icon"><i class="fas fa-swimming-pool"></i></div>
+                    <h4>Infinity Pools</h4>
+                    <p>Multiple stunning pools with temperature control and poolside service.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="icon"><i class="fas fa-utensils"></i></div>
+                    <h4>Fine Dining</h4>
+                    <p>Multiple award-winning restaurants offering global cuisines.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="icon"><i class="fas fa-cocktail"></i></div>
+                    <h4>Lounge Bars</h4>
+                    <p>Sip signature cocktails with spectacular sunset views.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="icon"><i class="fas fa-wifi"></i></div>
+                    <h4>High-Speed Wi-Fi</h4>
+                    <p>Complimentary high-speed internet access throughout the resort.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="icon"><i class="fas fa-car"></i></div>
+                    <h4>Valet Parking</h4>
+                    <p>Complimentary secure parking and premium valet service.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="icon"><i class="fas fa-concierge-bell"></i></div>
+                    <h4>24/7 Concierge</h4>
+                    <p>Dedicated staff to assist with your every need and arrangement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dine Section -->
+    <section class="dine section bg-light" id="dine">
+        <div class="container">
+            <div class="dine-container">
+                <div class="dine-content">
+                    <span class="subtitle">Culinary Journey</span>
+                    <h2>Dine & Drink</h2>
+                    <p>Embark on a gastronomic adventure at Staycation. Our expert chefs craft exquisite dishes using
+                        locally sourced, fresh ingredients. Whether you desire a romantic dinner under the stars, a
+                        vibrant buffet, or a casual poolside snack, we have an array of dining options to satisfy every
+                        palate.</p>
+                    <ul class="dine-list">
+                        <li><i class="fas fa-check-circle"></i> The Horizon - Signature Seafood</li>
+                        <li><i class="fas fa-check-circle"></i> Terra - Authentic Italian</li>
+                        <li><i class="fas fa-check-circle"></i> The Oasis - Poolside Bar & Grill</li>
+                        <li><i class="fas fa-check-circle"></i> In-Room Dining (24/7)</li>
+                    </ul>
+                    <a href="#contact" class="btn-primary mt-4">Reserve a Table</a>
+                </div>
+                <div class="dine-image-grid">
+                    <!-- We use pool day as a placeholder for a vibrant setting, could be a poolside bar -->
+                    <img src="assets/pool_day.png" alt="Poolside Dining" class="img-large">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences & Packages -->
+    <section class="experiences section" id="experiences">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="subtitle">Curated For You</span>
+                <h2>Packages & Experiences</h2>
+            </div>
+
+            <div class="cards-grid">
+                <div class="experience-card">
+                    <div class="img-wrapper">
+                        <img src="assets/pool_day.png" alt="Tropical Escape Package">
+                    </div>
+                    <div class="exp-content">
+                        <h3>Tropical Escape</h3>
+                        <p>3 Nights accommodation, daily breakfast, and a complimentary 60-minute couples massage.</p>
+                        <a href="#" class="link-btn btn-view-package" data-package="tropical">View Package <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="img-wrapper">
+                        <img src="assets/nature_view.png" alt="Adventure Package">
+                    </div>
+                    <div class="exp-content">
+                        <h3>Nature & Adventure</h3>
+                        <p>Guided hiking tours, mountain biking, and a special picnic basket amidst the lush greenery.
+                        </p>
+                        <a href="#" class="link-btn btn-view-package" data-package="adventure">View Package <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="img-wrapper">
+                        <img src="assets/pool_night.png" alt="Romantic Getaway">
+                    </div>
+                    <div class="exp-content">
+                        <h3>For Special Evening</h3>
+                        <p>Private candlelit dinner by the pool, champagne on arrival, and late checkout.</p>
+                        <a href="#" class="link-btn btn-view-package" data-package="romantic">View Package <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weddings & Festive -->
+    <section class="events section bg-dark text-white" id="events">
+        <div class="container">
+            <div class="events-split">
+                <div class="events-img">
+                    <img src="assets/pool_night.png" alt="Magical Night Event at Resort" id="events-main-img">
+                </div>
+                <div class="events-content">
+                    <span class="subtitle">Celebrate with us</span>
+                    <h2 class="text-white">Weddings & Festive</h2>
+                    <p>Make your special moments truly unforgettable. From fairy-tale weddings to grand festive
+                        celebrations, Staycation provides the perfect magical backdrop.</p>
+
+                    <div class="event-tabs">
+                        <div class="tab active" data-target="weddings">Weddings</div>
+                        <div class="tab" data-target="festive">Festive Events</div>
+                        <div class="tab" data-target="corporate">Corporate retreats</div>
+                    </div>
+
+                    <div class="tab-content active" id="weddings">
+                        <p>Exchange your vows surrounded by breathtaking views. Our dedicated wedding planners will
+                            handle every detail, ensuring your day is nothing short of perfection.</p>
+                        <ul class="feature-list-light">
+                            <li>Customizable Venues (Indoor & Outdoor)</li>
+                            <li>Bespoke Catering Menus</li>
+                            <li>Expert Event Coordination</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="subtitle">Get in Touch</span>
+                    <h2>Contact Us</h2>
+                    <p>Ready to book your escape or have a question? Our team is here to assist you.</p>
+
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Serenity Boulevard, Highland Peaks, CA 90210</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 0987654123-STAY</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>reservations@staycation.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="booking-form">
+                        <h3>Send an Inquiry</h3>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="check-in">Check-in</label>
+                                <input type="date" id="check-in" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="check-out">Check-out</label>
+                                <input type="date" id="check-out" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Select Room Type</option>
+                                <option value="deluxe">Standard Room</option>
+                                <option value="suite">Delux Room</option>
+                                <option value="villa">Suite</option>
+                                <option value="villa">Studio Room</option>
+                                <option value="villa">Connecting Rooms</option>
+                                <option value="villa">Single Room</option>
+                                <option value="villa">Premium Suite</option>
+                                <option value="villa">Premium Deluxe Room</option>
+
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Special Requests or Messages..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-100">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <h2 class="footer-logo">Staycation.</h2>
+            <p>&copy; 2026 Staycation Resort. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Room Modal -->
+    <div id="roomModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img-container">
+                    <img id="modal-img" src="" alt="Room Image">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-title">Room Title</h2>
+                    <p id="modal-desc">Description</p>
+                    <ul id="modal-features" class="room-features">
+                    </ul>
+                    <div class="modal-price-book">
+                        <h3 id="modal-price">Price</h3>
+                        <a href="#contact" class="btn-primary"
+                            onclick="document.getElementById('roomModal').style.display='none'">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Package Modal -->
+    <div id="packageModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal close-package-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img-container">
+                    <img id="pkg-modal-img" src="" alt="Package Image">
+                </div>
+                <div class="modal-info">
+                    <h2 id="pkg-modal-title">Package Title</h2>
+                    <p id="pkg-modal-desc">Description</p>
+                    <div id="pkg-modal-includes" style="margin-bottom: 2rem;">
+                        <h4 style="margin-bottom: 0.5rem; color: var(--secondary-color); font-size: 1.2rem;">Package
+                            Includes:</h4>
+                        <ul class="feature-list-light" id="pkg-features"></ul>
+                    </div>
+
+                    <div class="person-selector"
+                        style="margin-bottom: 2rem; background: var(--bg-light); padding: 1.5rem; border-radius: 4px;">
+                        <label for="person-count"
+                            style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Select Number of Persons
+                            (Room configuration):</label>
+                        <select id="person-count" class="form-select"
+                            style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; background: var(--white); font-family: var(--font-body); font-size: 1rem; cursor: pointer;">
+                            <option value="1">1 Person (Single Room)</option>
+                            <option value="2" selected>2 Persons (Double/Twin Room)</option>
+                            <option value="3">3 Persons (Suite / Extra Bed)</option>
+                            <option value="4">4 Persons (Connecting Rooms)</option>
+                            <option value="6">6 Persons (Presidential Villa)</option>
+                        </select>
+                    </div>
+
+                    <div class="modal-price-book">
+                        <div>
+                            <span
+                                style="font-size: 0.9rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 1px;">Total
+                                Price</span>
+                            <h3 id="pkg-modal-price" style="font-size: 2.2rem; margin-top: 0.2rem;">Price</h3>
+                        </div>
+                        <a href="#contact" class="btn-primary"
+                            onclick="document.getElementById('packageModal').style.display='none'">Book Package</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
